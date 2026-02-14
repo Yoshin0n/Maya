@@ -1,0 +1,66 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #FFB6C1;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    overflow: hidden;
+}
+
+.container {
+    position: relative;
+    z-index: 2;
+}
+
+.sticker {
+    width: clamp(80px, 25vw, 300px);
+    margin-top: 15px;
+    animation: pop 0.4s ease;
+}
+
+
+h1 {
+    font-size: clamp(24px, 5vw, 40px);
+    margin-bottom: 40px;
+    color: white;
+}
+
+.buttons {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    position: relative;
+}
+
+button {
+    padding: 16px 30px;
+    font-size: clamp(16px, 4vw, 22px);
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.yes {
+    background: #FFFFFF;
+    color: black;
+}
+
+    .yes:hover {
+        transform: scale(1.1);
+    }
+
+.no {
+    background: #C8A2C8;
+    color: black;
+    position: relative;
+    transition: transform 0.3s ease;
+    z-index: 1;
+}
+
+.hidden {
+    display: none;
+}
